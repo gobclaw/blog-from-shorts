@@ -1,0 +1,7 @@
+{
+  "name": "blog-from-shorts",
+  "description": "Claude Code skill that turns completed YouTube Shorts into SEO-optimized blog articles. Autonomous pipeline: queue -> research -> write -> commit -> deploy -> index.",
+  "author": {
+    "name": "Aaron"
+  }
+}
